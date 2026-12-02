@@ -11,7 +11,7 @@
 		<a href={resolve('/holding-space-short-series/apply')} class="button-link right">Register</a>
 
 		<p>
-			The <b>Holding Space Series</b> is a simple, accessible 5 week programme for anyone who wants
+			The <b>Holding Space Series</b> is a simple, accessible 5 or 10 week programme for anyone who wants
 			to build their confidence and practical skills in facilitation.
 		</p>
 
@@ -45,12 +45,6 @@
 			This series can stand alone as a practical introduction, or act as a stepping stone into the
 			more in-depth <b>Holding Space for Change</b> programme — where you’ll deepen your practice over
 			a longer, cohort-based journey.
-		</p>
-
-		<p>
-			This series is offered on a pay-what-you-can basis, with a suggested contribution of £100 to
-			support the time, care, and facilitation involved, while ensuring cost is not a barrier to
-			participation.
 		</p>
 
 		<p>The next series will kick off on the following dates:</p>
