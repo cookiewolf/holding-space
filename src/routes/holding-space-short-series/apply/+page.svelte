@@ -1,4 +1,4 @@
-<script>
+	<script>
 	import Description from '../../../components/Description.svelte';
 </script>
 
@@ -14,13 +14,35 @@
 				<fieldset>
 					<legend>Which cohort would you like to sign up to be part of? *</legend>
 					<label>
-						<input type="radio" name="cohort" value="Tuesdays 12-2PM BST, 22nd September - 20th October" required />
-						Tuesdays 12-2PM BST, 22nd September - 20th October
+						<input type="radio" name="cohort" value="Developing your reflective practice (Tuesdays from 19th Jan - 23rd March - 10-11am GMT)" required />
+						Developing your reflective practice (Tuesdays from 19th Jan - 23rd March at 10-11am GMT)
 					</label>
 
 					<label>
-						<input type="radio" name="cohort" value="Thursdays 7-9PM GMT, 12th November - 10th December" required />
-						Thursdays 7-9PM GMT, 12th November - 10th December
+						<input type="radio" name="cohort" value="Facilitation fundamentals (Fridays from 12th Feb - 12th March at 10-12 GMT)" required />
+						Facilitation fundamentals (Fridays from 12th Feb - 12th March at 10-12 GMT)
+					</label>
+				</fieldset>
+			</div>
+<div class="question">
+				<fieldset>
+					<legend>Which price tier would you like to be invoiced for?*</legend>
+					<label>
+						<input type="radio" name="price" value="£100" required />
+						Self-funded: £100
+					</label>
+
+					<label>
+						<input type="radio" name="cohort" value="£200" required />
+						Organisation-funded: £200
+					</label>
+					<label>
+						<input type="radio" name="cohort" value="£300" required />
+						Solidarity: £300
+					</label>
+				<label>
+						<input type="radio" name="cohort" value="£0" required />
+						I'm unable to contribute financially
 					</label>
 				</fieldset>
 			</div>
@@ -44,7 +66,7 @@
 				<Description id="identitity-description">
 					This is an optional question but your responses will help me to understand the diversity
 					of experience and perspective present within the room, and consider what this means for
-					potential power dynamics and experiences of the space
+					potential power dynamics and experiences of the space.
 				</Description>
 				<textarea
 					rows="5"
@@ -63,7 +85,7 @@
 			</div>
 
 			<div class="question">
-				<label for="facilitating-confidence-expanded"> Please expand on your answer </label>
+				<label for="facilitating-confidence-expanded"> How are you hoping to develop through this experience?</label>
 				<textarea
 					rows="6"
 					id="facilitating-confidence-expanded"
@@ -73,7 +95,7 @@
 
 			<div class="question">
 				<label for="experiences"
-					>Is there anything else you'd like me to know about you and your experiences before the
+					>Is there anything else you'd like us to know about you before the
 					first session?</label
 				>
 				<textarea rows="6" id="experiences" name="experiences"></textarea>
