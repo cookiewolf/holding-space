@@ -20,7 +20,7 @@
 
 					<label>
 						<input type="radio" name="cohort" value="Facilitation fundamentals (Fridays from 12th Feb - 12th March at 10-12 GMT)" required />
-						Facilitation fundamentals (Fridays from 12th Feb - 12th March at 10-12 GMT)
+						Building confidence (Fridays from 12th Feb - 12th March at 10-12 GMT)
 					</label>
 				</fieldset>
 			</div>
@@ -72,16 +72,9 @@
 					rows="5"
 					id="your-identity"
 					name="your-identity"
-					aria-describedby="identitity-description"
+					aria-describedby="identity-description"
 					placeholder="e.g. white autistic woman in her mid-40s"
 				></textarea>
-			</div>
-
-			<div class="question">
-				<label for="facilitating-confidence">
-					How confident do you feel currently in facilitating group discussions?(1-5)
-				</label>
-				<textarea rows="6" id="facilitating-confidence" name="facilitating-confidence"></textarea>
 			</div>
 
 			<div class="question">
