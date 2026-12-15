@@ -23,6 +23,7 @@
 		</p>
 
 		<p>We currently have two series for you choose from:</p>
+
 		<h2>Building confidence in facilitation</h2>
 		<b> (Fridays from 12th Feb - 12th March at 10-12 GMT)</b>
 		<p>
@@ -30,6 +31,8 @@
 			underequipped, unsure or anxious when facilitating others. The programme will give you space
 			to explore the different layers of facilitation: from how you structure a workshop, to how you
 			show up as a facilitator, to how you respond when particular dynamics arrive in the space.
+		</p>
+		<p>	
 			We’ll practice a variety of facilitation methods that you can add to your toolkit, and help
 			you build shared understanding alongside others who face similar challenges. By the end of the
 			series, you will have more understanding of your facilitation style and some clear strategies
@@ -59,7 +62,7 @@
 		</p>
 		<p>
 			Each week will likely have a core exercise or topic as follows, but we will adapt the plan
-			based on what arises within the cohort
+			based on what arises within the cohort:
 		</p>
 		<ul>
 			<li>Setting intentions</li>
@@ -84,7 +87,7 @@
 			pricing tiers to reflect this, but we also continue to make free spaces available to those who
 			need it - just let us know when you sign up.
 		</p>
-		<ul>
+		<p><ul>
 			<li>Self-funded: £100</li>
 			<li>Organisation-funded: £200</li>
 			<li>
@@ -92,7 +95,7 @@
 				in order to make free spaces available - by opting for this price you will be supporting us
 				to continue to do this)
 			</li>
-		</ul>
+		</ul></p>
 		<p>
 			This series can stand alone as a practical introduction, or act as a stepping stone into the
 			more in-depth <b>Holding Space for Change</b> programme — where you’ll deepen your practice over
