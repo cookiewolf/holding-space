@@ -49,6 +49,7 @@
 			<li>Building shared understanding</li>
 			<li>Making commitments</li>
 		</ul>
+<a href={resolve('/holding-space-short-series/apply')} class="button-link">Register</a>
 
 		<h2>Developing your reflective practice</h2>
 		<b>(Tuesdays from 19th Jan - 23rd March - 10-11am GMT)</b>
@@ -76,6 +77,7 @@
 			<li>Min specs</li>
 			<li>Making embodied commitments</li>
 		</ul>
+<a href={resolve('/holding-space-short-series/apply')} class="button-link">Register</a>
 		<h2>Commitment and cost</h2>
 
 		<p>
