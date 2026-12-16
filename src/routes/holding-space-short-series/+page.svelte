@@ -89,7 +89,8 @@
 			pricing tiers to reflect this, but we also continue to make free spaces available to those who
 			need it - just let us know when you sign up.
 		</p>
-		<p><ul>
+<p></p>
+		<ul>
 			<li>Self-funded: £100</li>
 			<li>Organisation-funded: £200</li>
 			<li>
@@ -97,7 +98,7 @@
 				in order to make free spaces available - by opting for this price you will be supporting us
 				to continue to do this)
 			</li>
-		</ul></p>
+		</ul>
 		<p>
 			This series can stand alone as a practical introduction, or act as a stepping stone into the
 			more in-depth <b>Holding Space for Change</b> programme — where you’ll deepen your practice over
