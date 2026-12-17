@@ -33,15 +33,15 @@
 					</label>
 
 					<label>
-						<input type="radio" name="cohort" value="£200" required />
+						<input type="radio" name="price" value="£200" required />
 						Organisation-funded: £200
 					</label>
 					<label>
-						<input type="radio" name="cohort" value="£300" required />
+						<input type="radio" name="price" value="£300" required />
 						Solidarity: £300
 					</label>
 				<label>
-						<input type="radio" name="cohort" value="£0" required />
+						<input type="radio" name="price" value="£0" required />
 						I'm unable to contribute financially
 					</label>
 				</fieldset>
